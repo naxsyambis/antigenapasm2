@@ -1,0 +1,14 @@
+Description 
+
+pico asm1 medium 
+
+#Apa yang dikembalikan oleh asm2(0x350)? Kirimkan bendera sebagai nilai heksadesimal (dimulai dengan 0x). 
+
+#CATATAN: Pengiriman Anda untuk pertanyaan ini TIDAK akan dalam format bendera normal.
+
+
+HINT : flagnya tidak format yang biasa, TI404+flag dan https://www.tutorialspoint.com/assembly_programming/assembly_conditions.htm
+
+flag hasil 0x341
+
+
